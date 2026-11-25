@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d0f12" />
+    <title>Park Villas | Tower and Residences</title>
+    <meta name="description" content="Park Villas, Makati: choose a floor, walk through the arrival lobby and a full-floor sky villa in 360." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2a24'/%3E%3Cpath d='M8 22V12l8-5 8 5v10' fill='none' stroke='%23d8c7a3' stroke-width='2'/%3E%3C/svg%3E" />
+    <!-- the tower picture's small copy is what the first screen shows: ask for it before the scripts have run (not when
+         the address opens a view inside, where it would only hold that view's picture up) -->
+    <script>
+      if (!/#(gf|villa)-/.test(location.hash)) {
+        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'image'; l.href = './showcase/hero-sm.jpg'; document.head.appendChild(l);
+      }
+    </script>
+    <!-- what shows until the scripts have come (on a slow connection that is a few seconds) -->
+    <style>
+      html, body { margin: 0; background: #0d0f12; }
+      .boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+        color: #e9e4da; font: 300 30px/1 Georgia, 'Times New Roman', serif; letter-spacing: 0.01em; }
+      .boot small { font: 600 11px/1 system-ui, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.6; }
+      .boot i { width: 18px; height: 18px; margin-top: 8px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.2); border-top-color: #e9e4da;
+        animation: boot-spin 0.9s linear infinite; }
+      @keyframes boot-spin { to { transform: rotate(360deg); } }
+    </style>
+    <script type="module" crossorigin src="./assets/showcase-_KoeitOA.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-hYoiyU9M.js">
+    <link rel="stylesheet" crossorigin href="./assets/showcase-D8W_0G0D.css">
+  </head>
+  <body>
+    <div id="root"><div class="boot">Park Villas<small>Makati · Loading</small><i></i></div></div>
+  </body>
+</html>
